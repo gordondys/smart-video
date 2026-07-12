@@ -1,0 +1,14 @@
+name = "smart-video"
+
+main = "worker.js"
+
+compatibility_date = "2026-07-12"
+
+
+[[d1_databases]]
+
+binding = "DB"
+
+database_name = "smart-video-db"
+
+database_id = "ISI_DATABASE_ID_KAMU"
